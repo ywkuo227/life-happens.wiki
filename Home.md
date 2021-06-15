@@ -11,9 +11,11 @@ As a user, I want to have quick glance at my to-do list, weather, stock market f
 
 ## Wireframe or sketch of the design
 Login UI
+
 ![Login UI](https://github.com/ywkuo227/life-happens/blob/ae879bdfe344dc6f3932a8af50370203d0cc4dd7/assets/img/poc/login%20ui.png)
 
 Main UI
+
 ![Main UI](https://github.com/ywkuo227/life-happens/blob/ae879bdfe344dc6f3932a8af50370203d0cc4dd7/assets/img/poc/main%20ui.png)
 
 ## APIs to be used
