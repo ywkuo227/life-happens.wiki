@@ -1,5 +1,3 @@
-# Welcome to the Life Happens wiki!
-
 ## Project title
 Life Happens
 
