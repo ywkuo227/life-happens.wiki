@@ -10,7 +10,7 @@ This web app allows user to have a quick glance of his/her day. The interface di
 As a user, I want to have quick glance at my to-do list, weather, stock market flow and the news. So I can plan my day accordingly.
 
 ## Wireframe or sketch of the design
-
+![Login UI](/assets/img/poc/login ui.png)
 
 ## APIs to be used
 * jQuery
